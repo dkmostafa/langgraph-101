@@ -8,6 +8,7 @@ The workflow consists of three main nodes:
 3️⃣ Answer Node: Aggregates research output and produces one final, well-structured response.
 
 ## What This Sample Covers
+- Creating a simple Node
 - Creating a simple agent while demonstrating edges and conditional edges  
 - Managing graph state to allow data to flow between nodes  
 - Integrating LLM capability using Groq  
